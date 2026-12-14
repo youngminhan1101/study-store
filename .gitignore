@@ -1,0 +1,6 @@
+# Keep the shared template path, skip local Obsidian state
+.obsidian/*
+!.obsidian/templates.json
+.trash/
+Thumbs.db
+.DS_Store
